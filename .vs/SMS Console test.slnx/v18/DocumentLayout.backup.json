@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|c:\\users\\administrator\\source\\repos\\sms console test\\sms console test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|solutionrelative:sms console test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|c:\\users\\administrator\\source\\repos\\sms console test\\sms console test\\rawsmppclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|solutionrelative:sms console test\\rawsmppclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|c:\\users\\administrator\\source\\repos\\sms console test\\sms console test\\program1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|solutionrelative:sms console test\\program1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|c:\\users\\administrator\\source\\repos\\sms console test\\sms console test\\program2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|solutionrelative:sms console test\\program2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|c:\\users\\administrator\\source\\repos\\sms console test\\sms console test\\sms console test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|solutionrelative:sms console test\\sms console test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|c:\\users\\administrator\\source\\repos\\sms console test\\sms console test\\smpppdu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|solutionrelative:sms console test\\smpppdu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|c:\\users\\administrator\\source\\repos\\sms console test\\sms console test\\smpphelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D91BBE1-8973-DDE9-4D79-6FA2432A82B5}|SMS Console test\\SMS Console test.csproj|solutionrelative:sms console test\\smpphelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\Program.cs",
+              "RelativeDocumentMoniker": "SMS Console test\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\Program.cs",
+              "RelativeToolTip": "SMS Console test\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:35:45.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SmppPdu.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\SmppPdu.cs",
+              "RelativeDocumentMoniker": "SMS Console test\\SmppPdu.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\SmppPdu.cs",
+              "RelativeToolTip": "SMS Console test\\SmppPdu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:35:01.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SmppHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\SmppHelper.cs",
+              "RelativeDocumentMoniker": "SMS Console test\\SmppHelper.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\SmppHelper.cs",
+              "RelativeToolTip": "SMS Console test\\SmppHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:33:59.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RawSmppClient.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\RawSmppClient.cs",
+              "RelativeDocumentMoniker": "SMS Console test\\RawSmppClient.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\RawSmppClient.cs",
+              "RelativeToolTip": "SMS Console test\\RawSmppClient.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAAOoAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:27:16.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program1.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\Program1.cs",
+              "RelativeDocumentMoniker": "SMS Console test\\Program1.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\Program1.cs",
+              "RelativeToolTip": "SMS Console test\\Program1.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T10:44:06.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SMS Console test.csproj",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\SMS Console test.csproj",
+              "RelativeDocumentMoniker": "SMS Console test\\SMS Console test.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\SMS Console test.csproj",
+              "RelativeToolTip": "SMS Console test\\SMS Console test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-10T14:03:46.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program2.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\Program2.cs",
+              "RelativeDocumentMoniker": "SMS Console test\\Program2.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\SMS Console test\\SMS Console test\\Program2.cs",
+              "RelativeToolTip": "SMS Console test\\Program2.cs",
+              "ViewState": "AgIAAEkBAAAAAAAAAAAAAJ8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T09:45:06.503Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

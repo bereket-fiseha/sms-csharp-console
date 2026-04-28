@@ -1,0 +1,114 @@
+﻿using Inetlab.SMPP;
+using Inetlab.SMPP.Common;
+using Inetlab.SMPP.PDU;
+using System;
+using System.Net.Mail;
+using System.Text;
+using System.Threading;
+
+namespace EthioTelecomSMS
+{
+    class Program
+    {
+        static bool delivered = false;
+
+        static void Main(string[] args)
+        {
+            string smscIp = "10.204.181.70";
+            int smscPort = 5019;
+            string systemId = "9477";
+            string password = "RdH$#477";
+            string receiver = "945492552"; // Local format
+            string message = "Test message from C#";
+
+            using (var client = new SmppClient())
+            {
+                // Event handlers
+                client.evConnected += OnConnected;
+                client.evDisconnected += OnDisconnected;
+                client.evPDU += OnPDUReceived;
+
+                Console.WriteLine("Connecting to SMSC...");
+
+                // Connect and bind
+                var connectResult = client.Connect(smscIp, smscPort);
+                if (connectResult != Inetlab.SMPP.Common.ConnectionStatus.Connected)
+                {
+                    Console.WriteLine($"Failed to connect: {connectResult}");
+                    return;
+                }
+
+                var bindResult = client.Bind(systemId, password, ConnectionMode.Transceiver);
+                if (bindResult != BindStatus.Success)
+                {
+                    Console.WriteLine($"Failed to bind: {bindResult}");
+                    return;
+                }
+
+                Console.WriteLine("✓ Bind successful");
+
+                // Send message
+                Console.Write("Sending...");
+
+                var submitResult = client.Submit(
+                    SMS.ForSubmit()
+                        .From(systemId, AddressTON.National, AddressNPI.ISDN)
+                        .To(receiver, AddressTON.National, AddressNPI.ISDN)
+                        .Text(message)
+                        .WithDeliveryReceipt()
+                );
+
+                if (submitResult.Status != SubmitStatus.Success)
+                {
+                    Console.WriteLine($"\n❌ Send failed: {submitResult.Status}");
+                    return;
+                }
+
+                Console.Write($" Message ID: {submitResult.MessageId}");
+
+                // Wait for delivery receipt (max 30 seconds)
+                int waited = 0;
+                while (!delivered && waited < 30)
+                {
+                    Thread.Sleep(1000);
+                    Console.Write(".");
+                    waited++;
+                }
+
+                // Cleanup
+                client.UnBind();
+                client.Disconnect();
+
+                if (delivered)
+                    Console.WriteLine("\n✅ MESSAGE DELIVERED SUCCESSFULLY!");
+                else
+                    Console.WriteLine("\n⚠️ Delivery timeout");
+            }
+        }
+
+        private static void OnConnected(object sender, EventArgs e)
+        {
+            Console.WriteLine("Connected to SMSC");
+        }
+
+        private static void OnDisconnected(object sender, EventArgs e)
+        {
+            Console.WriteLine("Disconnected from SMSC");
+        }
+
+        private static void OnPDUReceived(object sender, PDUEventArgs e)
+        {
+            if (e.PDU is DeliverSm deliverSm)
+            {
+                if (deliverSm.MessageText != null && deliverSm.MessageText.Contains("DELIVRD"))
+                {
+                    delivered = true;
+                }
+            }
+            else if (e.PDU is SubmitSmResp submitResp)
+            {
+                Console.Write($" ✓ Accepted (ID: {submitResp.MessageId})");
+            }
+        }
+    }
+}
